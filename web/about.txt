@@ -1,0 +1,7 @@
+Autor -- Ivan Pribanić
+
+Student informatike na Fakultetu Informatike i Digitalnih Tehnologija u Rijeci 
+s interesom za web razvoj, backend tehnologije i rad sa sustavima.
+
+Ova web stranica je dio seminarskog rada iz kolegija MMOS,
+izrađena kao minimalistična osobna "landing" aplikacija.

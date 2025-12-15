@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Ivan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="intro">
+      <h1 id="main-header">Ivan</h1>
+      <button id="dark-toggle">🌙</button>
+    </section>
+
+    <section class="about" id="about-content">
+        <!-- tekst is about.txt -->
+    </section>
+
+
+    <footer>
+      <p class="signature">— Ivan</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    fetch('about.txt')
+      .then(response => response.text())
+      .then(text => {
+        const aboutContent = document.getElementById('about-content');
+        
+        const formattedText = text.replace(/\n/g, '<br>');
+        
+        aboutContent.innerHTML = formattedText;
+      });
+  </script>
+</body>
+</html>

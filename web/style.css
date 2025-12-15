@@ -1,0 +1,160 @@
+:root {
+  --bg: #f6f6f4;
+  --text: #1f1f1f;
+  --muted: #6b6b6b;
+  --accent: #5c7cfa;
+}
+
+body.dark-mode {
+  --bg: #1f1f1f;
+  --text: #f6f6f4;
+  --muted: #aaaaaa;
+  --accent: #5c7cfa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 680px;
+  padding: 4rem 1.5rem;
+  margin: auto;
+}
+
+.intro {
+  position: relative;
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.about {
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+.links {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column; 
+  gap: 0.5rem;
+}
+
+.about-link {
+  text-decoration: none;
+  color: var(--text);        
+  font-weight: 500;          
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.about-link:hover {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+.main-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.main-links a {
+  text-decoration: none;
+  color: var(--text);        
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.main-links a:hover {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+
+.muted {
+  color: var(--muted);
+  cursor: default;
+}
+
+footer {
+  margin-top: 4rem;
+  color: var(--muted);
+}
+
+.signature {
+  font-style: italic;
+}
+
+#main-header {
+  cursor: pointer;
+  display: inline-block;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+#main-header:hover {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+#dark-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 1.2rem;
+  border: none;
+  background: none;     
+  color: var(--accent); 
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0.2rem 0.4rem;
+}
+
+#dark-toggle:hover {
+  color: #3f5cfa;
+}
+
+
+/* za manje uredaje (mobitele ..) */
+@media (max-width: 600px) {
+  .container {
+    padding: 2rem 1rem; /* manje paddinga na malim ekranima */
+  }
+
+  .intro h1 {
+    font-size: 2rem; /* manji header */
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .links {
+    flex-direction: column; /* linkovi jedan ispod drugog umjesto sve u jednom redu */
+    gap: 1rem;
+  }
+
+  #dark-toggle {
+    top: 0.5rem;
+    right: 0.5rem;
+    font-size: 1rem;
+  }
+}
